@@ -1,3 +1,5 @@
+import './globals.css';
+
 export const metadata = {
   title: 'Today',
   description: 'Daily focus page',
